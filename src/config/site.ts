@@ -22,7 +22,7 @@ export const site = {
   github: {
     user: 'gaiacalamari',
     /** Shown in "Featured tools", in this order. */
-    featured: ['WEBCQUISITION', 'PDFTrace', 'ForensicVisionPro', 'XT_ExtractDocsMail-'],
+    featured: ['WEBCQUISITION', 'PDFTrace', 'ImageVerity', 'XT_ExtractDocsMail-', 'AFIP'],
     /** Never listed (e.g. this website's own repository). */
     hidden: ['gaiacalamari.github.io', 'gaiacalamari'],
     showForks: false,
