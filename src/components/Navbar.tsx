@@ -7,7 +7,7 @@ import Mark from './Mark';
 import ThemeToggle from './ThemeToggle';
 import { GithubIcon, LinkedinIcon } from './BrandIcons';
 
-const links = ['about', 'method', 'expertise', 'projects', 'blog', 'record', 'faq'] as const;
+const links = ['about', 'expertise', 'projects'] as const;
 const observed = ['home', ...links, 'cv', 'contact'];
 
 export default function Navbar() {
